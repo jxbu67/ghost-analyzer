@@ -8,7 +8,7 @@ Finds hidden cheats in Minecraft Java mods, in the running game and on the PC ar
 
 *The flagged mods in the picture are harmless demo files.*
 
-**[Open the page](https://oscar0241243.github.io/ghost-analyzer/)** · **[Download for Windows](https://github.com/oscar0241243/ghost-analyzer/releases/latest)** · [Updates](https://oscar0241243.github.io/ghost-analyzer/#updates)
+**[Open the page](https://oscar0241243.github.io/ghost-analyzer/)** · **[Download for Windows](https://github.com/oscar0241243/ghost-analyzer/raw/main/download/Ghost%20Analyzer.exe)** · [Updates](https://oscar0241243.github.io/ghost-analyzer/#updates)
 
 ## What it checks
 

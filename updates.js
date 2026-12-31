@@ -1,6 +1,5 @@
 // The page reads everything that changes from this file.
-// New app version: add one entry at the top of UPDATES. Newest first.
-const REPO = "oscar0241243/ghost-analyzer"; // The download links use this.
+// New app version: replace download/Ghost Analyzer.exe and add one entry at the top of UPDATES. Newest first.
 const UPDATES = [
   { date: "2026-12-31", title: "X-ray packs, cheat scripts and split-up cheats", items: [
     "Catches X-ray texture packs, zipped or as a folder. The full scan missed these before.",

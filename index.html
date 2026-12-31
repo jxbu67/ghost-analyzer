@@ -27,7 +27,6 @@ nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
 nav b{font:600 22px "Pixelify Sans",sans-serif;margin-right:auto}
 .btn{display:inline-block;background:#fff;color:#000;font-weight:700;text-decoration:none;padding:13px 24px;box-shadow:0 5px #8a8a8a;clip-path:polygon(4px 0,calc(100% - 4px) 0,calc(100% - 4px) 4px,100% 4px,100% calc(100% + 5px),0 calc(100% + 5px),0 4px,4px 4px)}
 .btn:active{transform:translateY(3px);box-shadow:0 2px #8a8a8a}
-.btn[aria-disabled]{background:#2a2a2a;color:#ddd;box-shadow:0 5px #151515}
 #top{position:relative;display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding-block:24px 72px;overflow:clip}
 #top p{font-size:19px;margin:20px 0 30px;max-width:44ch}
 #top small{display:block;margin-top:20px;font-size:14px}
@@ -73,7 +72,7 @@ footer{border-top:1px solid #3a3a3a;padding-block:32px;font-size:14px;color:#a9a
   <div>
     <h1>Finds the cheats that hide in Minecraft mods</h1>
     <p>Ghost Analyzer reads your mods, the running game and the PC around it, then shows you the exact code behind every finding.</p>
-    <a class="btn get" href="#download">Download for Windows</a>
+    <a class="btn" href="download/Ghost%20Analyzer.exe" download>Download for Windows</a>
     <small class="dim">Windows 64-bit. Minecraft Java 1.20.1 and later.<br><span id="latest"></span></small>
   </div>
   <div class="ghost"><svg viewBox="0 30 512 450" role="img" aria-label="The Ghost Analyzer logo: a ghost with a scan line across it">
@@ -148,7 +147,7 @@ footer{border-top:1px solid #3a3a3a;padding-block:32px;font-size:14px;color:#a9a
 <section id="download"><div class="pair">
   <div><h2>Get Ghost Analyzer</h2>
   <ol><li>Download the file. There is nothing to install.</li><li>Open Ghost Analyzer.exe.</li><li>Press Scan everything. Minecraft can be open already, or you can start it later.</li></ol>
-  <p style="margin:26px 0"><a class="btn get" href="#download">Download for Windows</a></p>
+  <p style="margin:26px 0"><a class="btn" href="download/Ghost%20Analyzer.exe" download>Download for Windows</a></p>
   <p class="dim" style="font-size:14px">Windows may warn that the publisher is unknown, because the app isn't signed. Viewing Java code needs Java 11 or newer, and recording the running game needs a JDK 17 or newer.</p></div>
   <figure class="shot"><a href="assets/scan.png"><img src="assets/scan.png" width="1330" height="850" alt="Scan everything tab with its seven checks" loading="lazy"></a></figure>
 </div></section>
@@ -167,10 +166,6 @@ footer{border-top:1px solid #3a3a3a;padding-block:32px;font-size:14px;color:#a9a
     list.append(...u.items.map(i => el("li", i)));
     body.append(el("h3", u.title), list); row.append(when, body);
     document.getElementById("log").append(row);
-  }
-  for (const a of document.querySelectorAll(".get")) {
-    if (REPO) a.href = `https://github.com/${REPO}/releases/latest/download/Ghost.Analyzer.exe`;
-    else { a.textContent = "Download coming soon"; a.setAttribute("aria-disabled", "true"); }
   }
 }</script>
 </body>
