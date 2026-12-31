@@ -1,6 +1,10 @@
 // The page reads its updates from this file.
 // New app version: replace download/Ghost Analyzer.exe and add one entry at the top of UPDATES. Newest first.
 const UPDATES = [
+  { date: "2027-01-01", title: "Walking bots, combat code and hidden timers", items: [
+    "Bots that walk and turn for you are marked Review.",
+    "Mods that rewrite the game's combat code while it loads, or change its hidden click and break timers, are marked Review.",
+    "Word lists, media keys and round item menus no longer cause false flags."] },
   { date: "2027-01-01", title: "Cheat feature lists, scaffold and snap tap", items: [
     "A mod whose code lists several features that only cheats have, such as no fall, spider or kill aura, is now High.",
     "Mods that place blocks by themselves and snap tap mods are marked Review.",
