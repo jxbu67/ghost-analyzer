@@ -4,10 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
 <title>Ghost Analyzer</title>
-<meta name="claude:search" content="Product page for Ghost Analyzer, a Windows app that scans Minecraft Java mods, the running game and the PC for cheats. It shows screenshots, what is checked, test results, limits, a download link and an update list. Black and white with a large ghost logo and pixel lettering.">
-<meta name="description" content="Ghost Analyzer finds hidden cheats in Minecraft Java mods, in the running game and on the PC around it. For Windows.">
+<meta name="description" content="Ghost Analyzer checks Minecraft Java mods for hidden cheats and shows the code behind every finding. For Windows, no pin needed.">
 <meta property="og:title" content="Ghost Analyzer">
-<meta property="og:description" content="Finds hidden cheats in Minecraft Java mods, in the running game and on the PC around it.">
+<meta property="og:description" content="Checks Minecraft Java mods for hidden cheats and shows the code behind every finding.">
 <link rel="icon" href="assets/icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Pixelify+Sans:wght@500;600&display=swap">
 <style>
@@ -66,12 +65,12 @@ footer{border-top:1px solid #3a3a3a;padding-block:32px;font-size:14px;color:#a9a
 </style>
 </head>
 <body>
-<nav><b>Ghost Analyzer</b><a href="#checks">What it checks</a><a href="#pins">Pin scans</a><a href="#limits">Limits</a><a href="#updates">Updates</a><a href="#download">Download</a></nav>
+<nav><b>Ghost Analyzer</b><a href="#checks">What it checks</a><a href="#limits">Limits</a><a href="#updates">Updates</a><a href="#download">Download</a><a href="#pins">Ghost Scan</a></nav>
 
 <section id="top">
   <div>
     <h1>Finds the cheats that hide in Minecraft mods</h1>
-    <p>Ghost Analyzer reads your mods, the running game and the PC around it, then shows you the exact code behind every finding.</p>
+    <p>Ghost Analyzer reads what each mod really does, then shows you the exact code behind every finding. No pin, nothing to install.</p>
     <a class="btn" href="download/Ghost%20Analyzer.exe" download>Download for Windows</a>
     <small class="dim">Windows 64-bit. Minecraft Java 1.20.1 and later.<br><span id="latest"></span></small>
   </div>
@@ -95,13 +94,13 @@ footer{border-top:1px solid #3a3a3a;padding-block:32px;font-size:14px;color:#a9a
   <p>We took 129 cheat-like mods rated High and removed the names from their code. What they do still gave most of them away.</p>
   <div class="bar" role="img" aria-label="106 stayed High, 20 became Review, 3 showed nothing"><i style="width:82.2%"></i><i style="width:15.5%"></i><i style="width:2.3%"></i></div>
   <p><strong>106</strong> stayed High, <strong>20</strong> became Review and <strong>3</strong> showed nothing.</p>
-  <p class="dim" style="margin-top:18px;font-size:14px">Our own tests of the first 31 December 2026 version, with the Modrinth check on. The scan of a running game has been tested with a small stand-in game, not yet with full Minecraft. The check of Windows' own records has not been tested on a real PC yet.</p>
+  <p class="dim" style="margin-top:18px;font-size:14px">Our own tests of the first 31 December 2026 version, with the Modrinth check on. The mods-only app itself has not been tested on a real Windows PC yet.</p>
 </section>
 
 <section>
   <div class="pair">
     <div><h2>See which mods stand out</h2><p class="dim">Drop in a folder and every mod is rated High, Review or No flags, with the reason beside it.</p><p class="dim">Fabric, Quilt, Forge and NeoForge mods all work.</p></div>
-    <figure class="shot"><a href="assets/mods.png"><img src="assets/mods.png" width="1330" height="850" alt="Mods only tab: two demo cheats rated High, one Review, six normal mods with no flags"></a><figcaption>The three flagged mods are harmless demo files made for this picture.</figcaption></figure>
+    <figure class="shot"><a href="assets/mods.png"><img src="assets/mods.png" width="1330" height="850" alt="Scan mods tab: two demo cheats rated High, one Review, six normal mods with no flags"></a><figcaption>The three flagged mods are harmless demo files made for this picture.</figcaption></figure>
   </div>
   <div class="pair flip">
     <figure class="shot"><a href="assets/single.png"><img src="assets/single.png" width="1330" height="850" alt="Single mod tab: a kill aura finding with the methods and game calls behind it" loading="lazy"></a></figure>
@@ -110,49 +109,42 @@ footer{border-top:1px solid #3a3a3a;padding-block:32px;font-size:14px;color:#a9a
 </section>
 
 <section id="checks" style="background:#111">
-  <h2>One scan, seven places a cheat can hide</h2>
+  <h2>What it finds in your mods</h2>
   <dl>
-    <div><dt>Mods and game files</dt><dd>Every mod, plus configs, shader packs, libraries and Minecraft's own file. Code disguised as a picture or a log is found too.</dd></div>
-    <div><dt>Java options</dt><dd>Launcher settings and start options that could load a cheat before the game opens.</dd></div>
-    <div><dt>Running game</dt><dd>What Minecraft has really loaded, compared with the files on disk.</dd></div>
-    <div><dt>Game memory</dt><dd>Code that was injected, downloaded or decrypted, and mods whose file has been deleted.</dd></div>
-    <div><dt>Programs, drivers and devices</dt><dd>Injectors, clickers, macro scripts, risky drivers and boards that pose as a mouse. The memory of unsigned programs is read too.</dd></div>
-    <div><dt>Deleted files and traces</dt><dd>Known cheat tools that were downloaded or ran before, recently deleted code and signs of a clean-up.</dd></div>
-    <div><dt>Mouse clicks</dt><dd>Click rhythms that no hand can keep. Only clicks in the game are timed.</dd></div>
-    <div><dt>Known ghost clients</dt><dd>Vape, Doomsday, Raven, Novoware and MogDive are recognized by what is inside, so renaming the file doesn't help them.</dd></div>
+    <div><dt>Mods and the mods inside them</dt><dd>Every file in your mods folder is opened, including mods packed into other mods.</dd></div>
+    <div><dt>What the code does</dt><dd>Kill aura, triggerbot, aim assist, X-ray, ESP, auto clicker, auto totem, auto crystal and more, found by the game functions they use.</dd></div>
+    <div><dt>Hidden and encrypted code</dt><dd>Scrambled names, encrypted text and game calls hidden in helper classes.</dd></div>
+    <div><dt>Disguised mods</dt><dd>A cheat that uses a well-known mod's name, or a real mod with cheat code added.</dd></div>
+    <div><dt>Known cheat clients</dt><dd>Vape, Doomsday, Raven, Novoware and MogDive are recognized by what is inside, so renaming the file doesn't help them.</dd></div>
+    <div><dt>Scripts and texture packs</dt><dd>Cheat scripts for JsMacros and Minescript. Drop in a resource pack to check it for X-ray.</dd></div>
   </dl>
 </section>
-
-<section id="pins"><div class="two">
-  <div><h2>Player scans with a pin</h2><p>For server staff who need to check a player. Staff need a key from the owner of Ghost Analyzer to create pins.</p>
-  <p style="margin-top:28px"><a class="btn" href="https://ghost-analyzer.ghostanalyzer.workers.dev/">I have a pin</a></p></div>
-  <div><ol><li>You create a pin and give it to the player.</li><li>The player opens a small download, enters the pin and agrees to the scan.</li><li>It runs one scan and sends the report to you.</li></ol>
-  <p class="dim" style="margin-top:22px">The report lists flagged files and programs, the player's mods, their Minecraft name, the Windows version and whether the game was open. It has no screenshot, and the Windows user name and PC name are removed. Only the staff member who made the pin and the owner can read it. It is deleted after 30 days or earlier.</p>
-  <p class="dim" style="margin-top:14px;font-size:14px">New, and not yet tested on a real Windows PC or with Minecraft open.</p></div>
-</div></section>
 
 <section class="white" id="limits"><div class="two">
   <div><h2>What it can't promise</h2><ul>
     <li>A finding is a clue to check. It does not prove that someone cheated.</li>
     <li>"No flags" does not mean a mod is safe. Brand-new or well-encrypted cheats can still get past.</li>
-    <li>Drivers that hide inside Windows, a second computer and some keyboard macros can't be seen.</li>
-    <li>A game that runs as administrator can't be read.</li>
+    <li>It checks files only. It doesn't look at the running game, Java options or other programs.</li>
   </ul></div>
   <div><h2>What stays private</h2><ul>
-    <li>Results and the detection log stay on your PC. Only a scan with a pin sends a report.</li>
+    <li>Results and the detection log stay on your PC.</li>
     <li>To recognize official mods, the app sends a fingerprint of each mod file to Modrinth. File names and files are not sent, and you can switch this off.</li>
-    <li>Browser download lists are checked on your PC. Only matches with known cheats are kept, and visited pages are not read.</li>
-    <li>Keys, chat and passwords are never recorded.</li>
-    <li>Ask before you scan someone else's PC. The scan reads programs, their memory, recent file history and browser download lists.</li>
+    <li>To find your mods folder, it looks at your launchers' settings and at which game is running.</li>
   </ul></div>
 </div></section>
 
 <section id="download"><div class="pair">
   <div><h2>Get Ghost Analyzer</h2>
-  <ol><li>Download the file. There is nothing to install.</li><li>Open Ghost Analyzer.exe.</li><li>Press Scan everything. Minecraft can be open already, or you can start it later.</li></ol>
+  <ol><li>Download the file. There is nothing to install.</li><li>Open Ghost Analyzer.exe.</li><li>Press Scan my mods, or drop in a mod or a folder.</li></ol>
   <p style="margin:26px 0"><a class="btn" href="download/Ghost%20Analyzer.exe" download>Download for Windows</a></p>
-  <p class="dim" style="font-size:14px">Windows may warn that the publisher is unknown, because the app isn't signed. Viewing Java code needs Java 11 or newer, and recording the running game needs a JDK 17 or newer.</p></div>
-  <figure class="shot"><a href="assets/scan.png"><img src="assets/scan.png" width="1330" height="850" alt="Scan everything tab with its seven checks" loading="lazy"></a></figure>
+  <p class="dim" style="font-size:14px">Windows may warn that the publisher is unknown, because the app isn't signed. Viewing Java code needs Java 11 or newer.</p></div>
+  <figure class="shot"><a href="assets/home.png"><img src="assets/home.png" width="1330" height="850" alt="Home screen with the Scan my mods button" loading="lazy"></a></figure>
+</div></section>
+
+<section class="white" id="pins"><div class="two">
+  <div><h2>Need to check a player?</h2></div>
+  <div><p>Ghost Scan is a separate program for server staff. It also checks the running game, its memory, JVM arguments, other programs and deleted traces. The player enters a pin from staff, agrees, and staff get the report.</p>
+  <p style="margin-top:18px"><a href="https://ghost-analyzer.ghostanalyzer.workers.dev/">Open Ghost Scan</a></p></div>
 </div></section>
 
 <section id="updates" style="background:#111"><h2>Updates</h2><div id="log"></div><noscript>The update list needs JavaScript.</noscript></section>
