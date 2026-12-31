@@ -41,6 +41,6 @@ The mods-only app itself has not been tested on a real Windows PC yet.
 
 ## Need to check a player?
 
-[Ghost Scan](https://ghost-analyzer.ghostanalyzer.workers.dev/) is a separate program for server staff. It also checks the running game, its memory, JVM arguments, other programs and deleted traces, after the player enters a pin and agrees.
+[Ghost Scan](https://jxbu67.github.io/Ghost-Scanner/) is a separate program for server staff. It also checks the running game, its memory, JVM arguments, other programs and deleted traces, after the player enters a pin and agrees.
 
 Ghost Analyzer is not affiliated with Mojang or Microsoft. The Java viewer uses [CFR](https://www.benf.org/other/cfr/) under the MIT license.
