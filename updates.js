@@ -1,6 +1,11 @@
 // The page reads everything that changes from this file.
 // New app version: replace download/Ghost Analyzer.exe and add one entry at the top of UPDATES. Newest first.
 const UPDATES = [
+  { date: "2026-12-31", title: "Cheats with encrypted game calls", items: [
+    "Sees through mods that encrypt the names of the game functions they use, so a triggerbot hidden that way still gets its name.",
+    "We hid 66 test cheats this way. 50 are rated High, up from 20, and the other 16 are Review.",
+    "About 1,160 ordinary mods got no new flags.",
+    "We had no real mod with encrypted game calls to test on."] },
   { date: "2026-12-31", title: "X-ray packs, cheat scripts and split-up cheats", items: [
     "Catches X-ray texture packs, zipped or as a folder. The full scan missed these before.",
     "Reads scripts for JsMacros and Minescript. A script that finds players, aims and attacks is High.",
