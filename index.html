@@ -66,7 +66,7 @@ footer{border-top:1px solid #3a3a3a;padding-block:32px;font-size:14px;color:#a9a
 </style>
 </head>
 <body>
-<nav><b>Ghost Analyzer</b><a href="#checks">What it checks</a><a href="#limits">Limits</a><a href="#updates">Updates</a><a href="#download">Download</a></nav>
+<nav><b>Ghost Analyzer</b><a href="#checks">What it checks</a><a href="#pins">Pin scans</a><a href="#limits">Limits</a><a href="#updates">Updates</a><a href="#download">Download</a></nav>
 
 <section id="top">
   <div>
@@ -124,8 +124,11 @@ footer{border-top:1px solid #3a3a3a;padding-block:32px;font-size:14px;color:#a9a
 </section>
 
 <section id="pins"><div class="two">
-  <div><h2>Player scans with a pin</h2><p>Coming soon, for server staff who need to check a player.</p></div>
-  <ol><li>You create a pin and give it to the player.</li><li>The player opens a small download, enters the pin and agrees to the scan.</li><li>It runs one scan and sends the report to you.</li></ol>
+  <div><h2>Player scans with a pin</h2><p>For server staff who need to check a player. Staff need a key from the owner of Ghost Analyzer to create pins.</p>
+  <p style="margin-top:28px"><a class="btn" href="https://ghost-analyzer.ghostanalyzer.workers.dev/">I have a pin</a></p></div>
+  <div><ol><li>You create a pin and give it to the player.</li><li>The player opens a small download, enters the pin and agrees to the scan.</li><li>It runs one scan and sends the report to you.</li></ol>
+  <p class="dim" style="margin-top:22px">The report lists flagged files and programs, the player's mods, their Minecraft name, the Windows version and whether the game was open. It has no screenshot, and the Windows user name and PC name are removed. Only the staff member who made the pin and the owner can read it. It is deleted after 30 days or earlier.</p>
+  <p class="dim" style="margin-top:14px;font-size:14px">New, and not yet tested on a real Windows PC or with Minecraft open.</p></div>
 </div></section>
 
 <section class="white" id="limits"><div class="two">
@@ -136,7 +139,7 @@ footer{border-top:1px solid #3a3a3a;padding-block:32px;font-size:14px;color:#a9a
     <li>A game that runs as administrator can't be read.</li>
   </ul></div>
   <div><h2>What stays private</h2><ul>
-    <li>Results and the detection log stay on your PC.</li>
+    <li>Results and the detection log stay on your PC. Only a scan with a pin sends a report.</li>
     <li>To recognize official mods, the app sends a fingerprint of each mod file to Modrinth. File names and files are not sent, and you can switch this off.</li>
     <li>Browser download lists are checked on your PC. Only matches with known cheats are kept, and visited pages are not read.</li>
     <li>Keys, chat and passwords are never recorded.</li>

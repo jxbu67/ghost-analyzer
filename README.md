@@ -32,14 +32,18 @@ Our own tests of the first 31 December 2026 version, with the Modrinth check on:
 
 The scan of a running game has been tested with a small stand-in game, not yet with full Minecraft. The check of Windows' own records has not been tested on a real PC yet.
 
-## Coming soon: player scans with a pin
+## Player scans with a pin
 
-Server staff create a pin and give it to a player. The player enters it in a small download and agrees to the scan. It runs once and sends the report to the staff.
+Server staff create a pin and give it to a player. The player enters it in a small download and agrees to the scan. It runs once and sends the report to the staff. Staff need a key from the owner to create pins.
+
+**[I have a pin](https://ghost-analyzer.ghostanalyzer.workers.dev/)**
+
+The report lists flagged files and programs, the player's mods, their Minecraft name, the Windows version and whether the game was open. It has no screenshot, and the Windows user name and PC name are removed. Only the staff member who made the pin and the owner can read it. It is deleted after 30 days or earlier. This is new, and not yet tested on a real Windows PC or with Minecraft open.
 
 ## Good to know
 
 - A finding is a clue to check, not proof of cheating. "No flags" does not mean a mod is safe.
-- Results stay on your PC. The app sends only a fingerprint of each mod file to Modrinth, and you can switch that off. Browser download lists are checked on your PC, and only matches with known cheats are kept.
+- Results stay on your PC, unless you run a scan with a pin. The app sends only a fingerprint of each mod file to Modrinth, and you can switch that off. Browser download lists are checked on your PC, and only matches with known cheats are kept.
 - The app isn't signed, so Windows may warn that the publisher is unknown.
 - Ask before you scan someone else's PC. The scan reads programs, their memory, recent file history and browser download lists.
 
