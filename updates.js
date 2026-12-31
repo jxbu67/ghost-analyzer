@@ -1,6 +1,9 @@
 // The page reads its updates from this file.
 // New app version: replace download/Ghost Analyzer.exe and add one entry at the top of UPDATES. Newest first.
 const UPDATES = [
+  { date: "2027-01-01", title: "Faster mining and placing, higher steps", items: [
+    "Mods that break blocks faster, place blocks faster by changing the game's own code, or let you walk up whole blocks are marked Review.",
+    "Several normal content mods are no longer High by mistake."] },
   { date: "2027-01-01", title: "Auto crystal, key pressing and blocks through walls", items: [
     "Code that places and hits end crystals every tick is High.",
     "Mods that press keys or mouse buttons, show blocks through walls, or sneak and jump at block edges for the player are marked Review.",
