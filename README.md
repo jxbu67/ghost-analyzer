@@ -4,7 +4,7 @@
 
 Checks Minecraft Java mods for hidden cheats and shows the code behind every finding. For Windows 64-bit and Minecraft Java 1.20.1 and later. No pin, nothing to install.
 
-**[Open the page](https://oscar0241243.github.io/ghost-analyzer/)** · **[Download for Windows](https://github.com/oscar0241243/ghost-analyzer/raw/main/download/Ghost%20Analyzer.exe)** · [Updates](https://oscar0241243.github.io/ghost-analyzer/#updates)
+**[Open the page](https://jxbu67.github.io/ghost-analyzer/)** · **[Download for Windows](https://github.com/jxbu67/ghost-analyzer/raw/main/download/Ghost%20Analyzer.exe)** · [Updates](https://jxbu67.github.io/ghost-analyzer/#updates)
 
 ![A scan with two demo cheats rated High](assets/mods.png)
 

@@ -1,6 +1,10 @@
 // The page reads its updates from this file.
 // New app version: replace download/Ghost Analyzer.exe and add one entry at the top of UPDATES. Newest first.
 const UPDATES = [
+  { date: "2027-01-01", title: "Auto crystal, key pressing and blocks through walls", items: [
+    "Code that places and hits end crystals every tick is High.",
+    "Mods that press keys or mouse buttons, show blocks through walls, or sneak and jump at block edges for the player are marked Review.",
+    "A mod file without any code is no longer flagged only for words in its texts."] },
   { date: "2026-12-31", title: "Mods only, no pin", items: [
     "Ghost Analyzer now checks mods only. The full scan of the game and the PC moved to Ghost Scan, which needs a pin.",
     "Marks elytra autopilots, boxes around invisible players and hidden staff detectors as Review.",
