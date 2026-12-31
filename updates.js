@@ -1,6 +1,10 @@
 // The page reads everything that changes from this file.
 // New app version: replace download/Ghost Analyzer.exe and add one entry at the top of UPDATES. Newest first.
 const UPDATES = [
+  { date: "2026-12-31", title: "X-ray while drawing and hidden hotbar switching", items: [
+    "Mods that swap blocks while the game draws them are now High.",
+    "Recognizes crystal and tool switchers that disguise their hotbar changes.",
+    "Both checks were tested on examples we made, not on real mods yet."] },
   { date: "2026-12-31", title: "Player scans with a pin", items: [
     "Server staff can create a pin that lets a player run one scan and send them the report.",
     "The player sees what is checked and sent, and nothing is scanned before they agree."] },
