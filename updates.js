@@ -1,6 +1,9 @@
 // The page reads its updates from this file.
 // New app version: replace download/Ghost Analyzer.exe and add one entry at the top of UPDATES. Newest first.
 const UPDATES = [
+  { date: "2027-01-01", title: "Aim assist, printers and macros", items: [
+    "Mods that keep turning your view toward an entity are now High, also when they don't attack.",
+    "Block printers, bridging helpers, and spell or click macros are marked Review."] },
   { date: "2027-01-01", title: "Walking bots, combat code and hidden timers", items: [
     "Bots that walk and turn for you are marked Review.",
     "Mods that rewrite the game's combat code while it loads, or change its hidden click and break timers, are marked Review.",
