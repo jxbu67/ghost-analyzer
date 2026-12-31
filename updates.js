@@ -1,6 +1,9 @@
 // The page reads everything that changes from this file.
 // New app version: replace download/Ghost Analyzer.exe and add one entry at the top of UPDATES. Newest first.
 const UPDATES = [
+  { date: "2026-12-31", title: "Player scans with a pin", items: [
+    "Server staff can create a pin that lets a player run one scan and send them the report.",
+    "The player sees what is checked and sent, and nothing is scanned before they agree."] },
   { date: "2026-12-31", title: "Cheats with encrypted game calls", items: [
     "Sees through mods that encrypt the names of the game functions they use, so a triggerbot hidden that way still gets its name.",
     "We hid 66 test cheats this way. 50 are rated High, up from 20, and the other 16 are Review.",
