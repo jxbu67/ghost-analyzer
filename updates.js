@@ -1,6 +1,10 @@
 // The page reads its updates from this file.
 // New app version: replace download/Ghost Analyzer.exe and add one entry at the top of UPDATES. Newest first.
 const UPDATES = [
+  { date: "2027-01-01", title: "Cheat feature lists, scaffold and snap tap", items: [
+    "A mod whose code lists several features that only cheats have, such as no fall, spider or kill aura, is now High.",
+    "Mods that place blocks by themselves and snap tap mods are marked Review.",
+    "Mods that only ask whether a player is invisible are no longer flagged."] },
   { date: "2027-01-01", title: "Damaged files and cut-up cheats", items: [
     "Mod files that are damaged on purpose, but still load in Java, are now read in full.",
     "Cheats that are cut into many tiny classes are put together again before they are judged."] },
