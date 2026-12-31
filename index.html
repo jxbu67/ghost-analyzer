@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Ghost Analyzer</title>
+<meta name="claude:search" content="Product page for Ghost Analyzer, a Windows app that scans Minecraft Java mods, the running game and the PC for cheats. It shows screenshots, what is checked, test results, limits, a download link and an update list. Black and white with a large ghost logo and pixel lettering.">
+<meta name="description" content="Ghost Analyzer finds hidden cheats in Minecraft Java mods, in the running game and on the PC around it. For Windows.">
+<meta property="og:title" content="Ghost Analyzer">
+<meta property="og:description" content="Finds hidden cheats in Minecraft Java mods, in the running game and on the PC around it.">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Pixelify+Sans:wght@500;600&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+h1,h2,h3,dt,b{font-variant-ligatures:none!important}
+body{margin:0;color-scheme:dark;background:#000;color:#fff;font:17px/1.6 "Open Sans","Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Pixelify Sans","Segoe UI",sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,60px)}h2{font-size:clamp(30px,3.6vw,42px)}h3{font-size:22px;font-weight:500}
+p{margin:0;max-width:64ch}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+nav,section,footer{padding-inline:max(20px,calc((100vw - 1200px)/2))}
+section{padding-block:clamp(56px,7vw,104px)}
+.dim{color:#a9a9a9}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 28px;padding-block:14px;position:relative;z-index:2}
+nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
+nav b{font:600 22px "Pixelify Sans",sans-serif;margin-right:auto}
+.btn{display:inline-block;background:#fff;color:#000;font-weight:700;text-decoration:none;padding:13px 24px;box-shadow:0 5px #8a8a8a;clip-path:polygon(4px 0,calc(100% - 4px) 0,calc(100% - 4px) 4px,100% 4px,100% calc(100% + 5px),0 calc(100% + 5px),0 4px,4px 4px)}
+.btn:active{transform:translateY(3px);box-shadow:0 2px #8a8a8a}
+.btn[aria-disabled]{background:#2a2a2a;color:#ddd;box-shadow:0 5px #151515}
+#top{position:relative;display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding-block:24px 72px;overflow:clip}
+#top p{font-size:19px;margin:20px 0 30px;max-width:44ch}
+#top small{display:block;margin-top:20px;font-size:14px}
+.ghost{position:relative}
+.ghost svg{display:block;width:100%;max-width:540px;margin-inline:auto;overflow:visible}
+.sweep{animation:sweep 2.4s cubic-bezier(.6,0,.3,1) 1 both}
+@keyframes sweep{0%{transform:translateY(-230px)}55%{transform:translateY(150px)}100%{transform:none}}
+.white{background:#fff;color:#000}
+.white .dim{color:#555}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin:44px 0 32px}
+.nums b{display:block;font:600 clamp(56px,8vw,104px)/1 "Pixelify Sans",sans-serif;margin-bottom:10px}
+.bar{display:flex;height:34px;margin:34px 0 12px;border:2px solid #000}
+.bar i{display:block}.bar i:nth-child(1){background:#000}.bar i:nth-child(2){background:repeating-linear-gradient(135deg,#000 0 3px,#fff 3px 8px)}
+.shot{margin:0}.shot img{display:block;width:100%;height:auto;border:1px solid #333}
+.shot figcaption{font-size:14px;color:#a9a9a9;margin-top:12px}
+.pair{display:grid;grid-template-columns:1fr 1.7fr;gap:56px;align-items:center}
+.pair+.pair{margin-top:96px}.pair.flip{grid-template-columns:1.7fr 1fr}
+.pair h2{margin-bottom:18px}.pair p+p{margin-top:14px}
+dl{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px;margin:40px 0 0}
+dl div{border-top:1px solid #3a3a3a;padding:22px 0 26px}
+dd{margin:8px 0 0;color:#bdbdbd}dt{font:500 22px/1.2 "Pixelify Sans",sans-serif}
+ul{padding-left:1.1em;margin:0}li{margin:7px 0;max-width:68ch}
+ul{list-style:square}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}.two h2{margin-bottom:22px}
+ol{margin:0;padding-left:1.3em}ol li::marker{font-weight:700}
+.log{display:grid;grid-template-columns:190px 1fr;gap:8px 40px;border-top:1px solid #3a3a3a;padding:28px 0}
+.log time{color:#a9a9a9}.log h3{margin-bottom:10px}.log:first-of-type{margin-top:40px}
+footer{border-top:1px solid #3a3a3a;padding-block:32px;font-size:14px;color:#a9a9a9}
+@media(max-width:820px){
+ #top,.pair,.pair.flip,.two,dl{grid-template-columns:minmax(0,1fr)}
+ #top{padding-top:0;gap:12px}.ghost{order:-1}.ghost svg{max-width:280px}
+ .pair.flip .shot{order:1}.pair{gap:28px}.pair+.pair{margin-top:72px}
+ .nums{grid-template-columns:1fr;gap:28px}.log{grid-template-columns:1fr}
+ nav{gap:0 18px}nav b{width:100%}
+}
+@media(prefers-reduced-motion:reduce){.sweep{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><b>Ghost Analyzer</b><a href="#checks">What it checks</a><a href="#limits">Limits</a><a href="#updates">Updates</a><a href="#download">Download</a></nav>
+
+<section id="top">
+  <div>
+    <h1>Finds the cheats that hide in Minecraft mods</h1>
+    <p>Ghost Analyzer reads your mods, the running game and the PC around it, then shows you the exact code behind every finding.</p>
+    <a class="btn get" href="#download">Download for Windows</a>
+    <small class="dim">Windows 64-bit. Minecraft Java 1.20.1 and later.<br><span id="latest"></span></small>
+  </div>
+  <div class="ghost"><svg viewBox="0 30 512 450" role="img" aria-label="The Ghost Analyzer logo: a ghost with a scan line across it">
+    <defs><path id="g" d="M256 40C352 40 416 108 416 204C416 270 424 336 444 392C450 412 434 422 418 412C398 400 386 406 374 424C360 446 332 446 318 426C306 408 294 412 284 430C276 445 266 448 256 448C246 448 236 445 228 430C218 412 206 408 194 426C180 446 152 446 138 424C126 406 114 400 94 412C78 422 62 412 68 392C88 336 96 270 96 204C96 108 160 40 256 40Z"/><clipPath id="c"><use href="#g"/></clipPath></defs>
+    <g transform="translate(0 12)"><use href="#g" fill="#000" stroke="#fff" stroke-width="22" stroke-linejoin="round"/><use href="#g" fill="#000"/>
+    <ellipse cx="205" cy="172" rx="26" ry="39" fill="#fff"/><ellipse cx="307" cy="172" rx="26" ry="39" fill="#fff"/>
+    <path clip-path="url(#c)" fill="#fff" d="M294 460C290 404 286 372 292 344C304 372 310 404 312 460ZM218 460C222 404 226 372 220 344C208 372 202 404 200 460ZM384 440C376 398 366 370 352 346C376 366 392 390 404 436ZM128 440C136 398 146 370 160 346C136 366 120 390 108 436Z"/>
+    <path class="sweep" d="M20 287H3000" stroke="#fff" stroke-width="12" stroke-linecap="round"/></g>
+  </svg></div>
+</section>
+
+<section class="white">
+  <h2>Tested on real mods</h2>
+  <div class="nums">
+    <div><b>793</b>ordinary mods scanned to look for false alarms</div>
+    <div><b>0</b>of them rated High</div>
+    <div><b>20</b>of them marked Review, which means worth a look</div>
+  </div>
+  <h3 style="margin-bottom:10px">And when a cheat hides its name?</h3>
+  <p>We took 129 cheat-like mods rated High and removed the names from their code. What they do still gave most of them away.</p>
+  <div class="bar" role="img" aria-label="106 stayed High, 20 became Review, 3 showed nothing"><i style="width:82.2%"></i><i style="width:15.5%"></i><i style="width:2.3%"></i></div>
+  <p><strong>106</strong> stayed High, <strong>20</strong> became Review and <strong>3</strong> showed nothing.</p>
+  <p class="dim" style="margin-top:18px;font-size:14px">Our own tests of the first 31 December 2026 version, with the Modrinth check on. The scan of a running game has been tested with a small stand-in game, not yet with full Minecraft. The check of Windows' own records has not been tested on a real PC yet.</p>
+</section>
+
+<section>
+  <div class="pair">
+    <div><h2>See which mods stand out</h2><p class="dim">Drop in a folder and every mod is rated High, Review or No flags, with the reason beside it.</p><p class="dim">Fabric, Quilt, Forge and NeoForge mods all work.</p></div>
+    <figure class="shot"><a href="assets/mods.png"><img src="assets/mods.png" width="1330" height="850" alt="Mods only tab: two demo cheats rated High, one Review, six normal mods with no flags"></a><figcaption>The three flagged mods are harmless demo files made for this picture.</figcaption></figure>
+  </div>
+  <div class="pair flip">
+    <figure class="shot"><a href="assets/single.png"><img src="assets/single.png" width="1330" height="850" alt="Single mod tab: a kill aura finding with the methods and game calls behind it" loading="lazy"></a></figure>
+    <div><h2>Check the proof yourself</h2><p class="dim">Open a finding to see what the code does, in which class and which method. View Java opens that class as readable code with the matching lines marked.</p><p class="dim">The app never starts, changes or deletes a mod.</p></div>
+  </div>
+</section>
+
+<section id="checks" style="background:#111">
+  <h2>One scan, seven places a cheat can hide</h2>
+  <dl>
+    <div><dt>Mods and game files</dt><dd>Every mod, plus configs, shader packs, libraries and Minecraft's own file. Code disguised as a picture or a log is found too.</dd></div>
+    <div><dt>Java options</dt><dd>Launcher settings and start options that could load a cheat before the game opens.</dd></div>
+    <div><dt>Running game</dt><dd>What Minecraft has really loaded, compared with the files on disk.</dd></div>
+    <div><dt>Game memory</dt><dd>Code that was injected, downloaded or decrypted, and mods whose file has been deleted.</dd></div>
+    <div><dt>Programs, drivers and devices</dt><dd>Injectors, clickers, macro scripts, risky drivers and boards that pose as a mouse. The memory of unsigned programs is read too.</dd></div>
+    <div><dt>Deleted files and traces</dt><dd>Known cheat tools that were downloaded or ran before, recently deleted code and signs of a clean-up.</dd></div>
+    <div><dt>Mouse clicks</dt><dd>Click rhythms that no hand can keep. Only clicks in the game are timed.</dd></div>
+    <div><dt>Known ghost clients</dt><dd>Vape, Doomsday, Raven, Novoware and MogDive are recognized by what is inside, so renaming the file doesn't help them.</dd></div>
+  </dl>
+</section>
+
+<section id="pins"><div class="two">
+  <div><h2>Player scans with a pin</h2><p>Coming soon, for server staff who need to check a player.</p></div>
+  <ol><li>You create a pin and give it to the player.</li><li>The player opens a small download, enters the pin and agrees to the scan.</li><li>It runs one scan and sends the report to you.</li></ol>
+</div></section>
+
+<section class="white" id="limits"><div class="two">
+  <div><h2>What it can't promise</h2><ul>
+    <li>A finding is a clue to check. It does not prove that someone cheated.</li>
+    <li>"No flags" does not mean a mod is safe. Brand-new or well-encrypted cheats can still get past.</li>
+    <li>Drivers that hide inside Windows, a second computer and some keyboard macros can't be seen.</li>
+    <li>A game that runs as administrator can't be read.</li>
+  </ul></div>
+  <div><h2>What stays private</h2><ul>
+    <li>Results and the detection log stay on your PC.</li>
+    <li>To recognize official mods, the app sends a fingerprint of each mod file to Modrinth. File names and files are not sent, and you can switch this off.</li>
+    <li>Browser download lists are checked on your PC. Only matches with known cheats are kept, and visited pages are not read.</li>
+    <li>Keys, chat and passwords are never recorded.</li>
+    <li>Ask before you scan someone else's PC. The scan reads programs, their memory, recent file history and browser download lists.</li>
+  </ul></div>
+</div></section>
+
+<section id="download"><div class="pair">
+  <div><h2>Get Ghost Analyzer</h2>
+  <ol><li>Download the file. There is nothing to install.</li><li>Open Ghost Analyzer.exe.</li><li>Press Scan everything. Minecraft can be open already, or you can start it later.</li></ol>
+  <p style="margin:26px 0"><a class="btn get" href="#download">Download for Windows</a></p>
+  <p class="dim" style="font-size:14px">Windows may warn that the publisher is unknown, because the app isn't signed. Viewing Java code needs Java 11 or newer, and recording the running game needs a JDK 17 or newer.</p></div>
+  <figure class="shot"><a href="assets/scan.png"><img src="assets/scan.png" width="1330" height="850" alt="Scan everything tab with its seven checks" loading="lazy"></a></figure>
+</div></section>
+
+<section id="updates" style="background:#111"><h2>Updates</h2><div id="log"></div><noscript>The update list needs JavaScript.</noscript></section>
+
+<footer>Ghost Analyzer is not affiliated with Mojang or Microsoft. The Java viewer uses CFR by Lee Benfield, under the MIT license.</footer>
+<script src="updates.js"></script>
+<script>{
+  const day = d => new Date(d + "T12:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+  const el = (tag, text) => Object.assign(document.createElement(tag), { textContent: text ?? "" });
+  document.getElementById("latest").textContent = "Last updated " + day(UPDATES[0].date) + ".";
+  for (const u of UPDATES) {
+    const row = el("article"), body = el("div"), list = el("ul"), when = el("time", day(u.date));
+    row.className = "log"; when.dateTime = u.date;
+    list.append(...u.items.map(i => el("li", i)));
+    body.append(el("h3", u.title), list); row.append(when, body);
+    document.getElementById("log").append(row);
+  }
+  for (const a of document.querySelectorAll(".get")) {
+    if (REPO) a.href = `https://github.com/${REPO}/releases/latest/download/Ghost.Analyzer.exe`;
+    else { a.textContent = "Download coming soon"; a.setAttribute("aria-disabled", "true"); }
+  }
+}</script>
+</body>
+</html>
