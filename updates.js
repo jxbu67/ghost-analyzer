@@ -1,6 +1,11 @@
 // The page reads its updates from this file.
 // New app version: replace download/Ghost Analyzer.exe and add one entry at the top of UPDATES. Newest first.
 const UPDATES = [
+  { date: "2027-01-01", title: "Much faster scans", items: [
+    "Several mods are checked at the same time, and a scan starts right away with the mods folders found last time.",
+    "One file that cannot be opened no longer stops the scan.",
+    "New checks find mods that play for you in many ways, hide your mods from servers, keep items in closed menus, stop hits that would miss, or hold back network messages.",
+    "Mods that only press the use button are now marked Review instead of High."] },
   { date: "2027-01-01", title: "No slowdown and menu walking", items: [
     "Mods that stop the game from slowing you down while you eat, block or sneak are marked Review.",
     "Finds more mods that let you walk with a menu open, or that place or open blocks for you."] },
