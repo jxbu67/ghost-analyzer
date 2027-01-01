@@ -1,6 +1,9 @@
 // The page reads its updates from this file.
 // New app version: replace download/Ghost Analyzer.exe and add one entry at the top of UPDATES. Newest first.
 const UPDATES = [
+  { date: "2027-01-01", title: "Water bucket saves and fewer false flags", items: [
+    "Mods that place a water bucket for you when you fall are now High.",
+    "Fewer false flags on ordinary mods, such as menus, scroll wheel keys and inventory helpers."] },
   { date: "2027-01-01", title: "Hidden controls in cut-up cheats", items: [
     "Cheats that were cut into small pieces are now also found when they hide how they control the game."] },
   { date: "2027-01-01", title: "Cut-up cheats and NeoForge", items: [
