@@ -1,6 +1,10 @@
 // The page reads its updates from this file.
 // New app version: replace download/Ghost Analyzer.exe and add one entry at the top of UPDATES. Newest first.
 const UPDATES = [
+  { date: "2027-01-01", title: "Ore search, player pointers and auto clickers", items: [
+    "New checks find mods that search for ores around you or point to other players.",
+    "Auto clickers with an adjustable speed are now High, and more mods that show invisible players are found.",
+    "The h2 database library no longer causes a High result."] },
   { date: "2027-01-01", title: "Much faster scans", items: [
     "Several mods are checked at the same time, and a scan starts right away with the mods folders found last time.",
     "One file that cannot be opened no longer stops the scan.",
