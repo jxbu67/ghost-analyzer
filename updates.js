@@ -1,6 +1,9 @@
 // The page reads its updates from this file.
 // New app version: replace download/Ghost Analyzer.exe and add one entry at the top of UPDATES. Newest first.
 const UPDATES = [
+  { date: "2027-01-01", title: "Cut-up cheats and NeoForge", items: [
+    "Cheats that were cut into many small pieces to hide are put back together and found more often.",
+    "Finds more NeoForge cheats, walking bots, and mods that hide themselves from servers."] },
   { date: "2027-01-01", title: "Ore search, player pointers and auto clickers", items: [
     "New checks find mods that search for ores around you or point to other players.",
     "Auto clickers with an adjustable speed are now High, and more mods that show invisible players are found.",
