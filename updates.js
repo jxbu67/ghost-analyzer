@@ -1,6 +1,10 @@
 // The page reads its updates from this file.
 // New app version: replace download/Ghost Analyzer.exe and add one entry at the top of UPDATES. Newest first.
 const UPDATES = [
+  { date: "2027-01-01", title: "Invisible-block X-ray and hidden calls", items: [
+    "Finds X-ray that works by making blocks invisible. Mods that can hide whole blocks without a list of ores are marked Review.",
+    "Finds lock-on aim mods that hide their game calls, and cheats that spread their calls over many small helper classes.",
+    "About a dozen normal mods are no longer flagged by mistake."] },
   { date: "2027-01-01", title: "Aim assist, printers and macros", items: [
     "Mods that keep turning your view toward an entity are now High, also when they don't attack.",
     "Block printers, bridging helpers, and spell or click macros are marked Review."] },
