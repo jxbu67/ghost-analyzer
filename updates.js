@@ -1,6 +1,9 @@
 // The page reads its updates from this file.
 // New app version: replace download/Ghost Analyzer.exe and add one entry at the top of UPDATES. Newest first.
 const UPDATES = [
+  { date: "2027-01-01", title: "No slowdown and menu walking", items: [
+    "Mods that stop the game from slowing you down while you eat, block or sneak are marked Review.",
+    "Finds more mods that let you walk with a menu open, or that place or open blocks for you."] },
   { date: "2027-01-01", title: "Minecraft 26.3 and 26.4, fall savers and fake clicks", items: [
     "The checks now know the new mouse and drawing code of Minecraft 26.3 and 26.4.",
     "Mods that save you from falls, dodge for you, let you walk while a menu is open, or send made-up mouse clicks are marked Review.",
