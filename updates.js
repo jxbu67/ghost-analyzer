@@ -1,6 +1,10 @@
 // The page reads its updates from this file.
 // New app version: replace download/Ghost Analyzer.exe and add one entry at the top of UPDATES. Newest first.
 const UPDATES = [
+  { date: "2027-01-01", title: "Minecraft 26.3 and 26.4, fall savers and fake clicks", items: [
+    "The checks now know the new mouse and drawing code of Minecraft 26.3 and 26.4.",
+    "Mods that save you from falls, dodge for you, let you walk while a menu is open, or send made-up mouse clicks are marked Review.",
+    "About ten false flags from ordinary words are gone."] },
   { date: "2027-01-01", title: "Invisible-block X-ray and hidden calls", items: [
     "Finds X-ray that works by making blocks invisible. Mods that can hide whole blocks without a list of ores are marked Review.",
     "Finds lock-on aim mods that hide their game calls, and cheats that spread their calls over many small helper classes.",
