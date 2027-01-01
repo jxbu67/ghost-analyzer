@@ -1,6 +1,9 @@
 // The page reads its updates from this file.
 // New app version: replace download/Ghost Analyzer.exe and add one entry at the top of UPDATES. Newest first.
 const UPDATES = [
+  { date: "2027-01-01", title: "More auto clickers and auto totems", items: [
+    "Auto clickers that use the game's own attack function are found.",
+    "Auto totems that look for the totem's effect instead of its name are found."] },
   { date: "2027-01-01", title: "Fairer results and hidden Java agents", items: [
     "Fewer false High results: guide texts that only explain cheat words, 3D mouse controllers and some common libraries are judged more fairly.",
     "New check for mods that hide content and start their own Java agent."] },
